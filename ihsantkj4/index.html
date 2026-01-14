@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Joestar — Beranda</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page" data-page="index">
+  <!-- NAV -->
+  <header class="nav">
+    <div class="brand">
+      <!-- Ganti 'logo.png' kalau nama file logo lo beda -->
+      <img src="ihsantkj4/logo.png" alt="Joestar Logo" class="brand-logo" onerror="this.style.display='none'">
+      <div class="logo-text glitch" data-text="Joestar">Joestar</div>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html" data-link>Beranda</a>
+      <a href="about.html" data-link>Layanan</a>
+      <a href="#about" data-scroll>Tentang</a>
+      <a href="#contact" data-scroll>Kontak</a>
+    </nav>
+    <button class="hamburger" aria-label="menu" title="Menu" id="hambtn">☰</button>
+  </header>
+
+  <!-- OVERLAY TRANSITION -->
+  <div id="page-overlay" class="page-overlay"></div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-left">
+      <h1 class="hero-title glitch-large" data-text="Melindungi Masa Depan Digital">
+        Melindungi Masa Depan Digital
+      </h1>
+      <p class="hero-sub">Proteksi jaringan, pengujian penetrasi, dan enkripsi tingkat lanjut untuk organisasi modern.</p>
+      <div class="hero-ctas">
+        <a href="about.html" class="btn primary" data-link>Lihat Layanan</a>
+        <a href="#contact" class="btn ghost" data-scroll>Hubungi Kami</a>
+      </div>
+
+      <div class="trust">
+        <span class="chip">Audit & Monitoring 24/7</span>
+        <span class="chip">Laporan Risiko Lengkap</span>
+        <span class="chip">SLA Enterprise</span>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <!-- Slider controlled by JS -->
+      <div class="slider" id="main-slider" aria-hidden="false">
+        <div class="slides">
+          <div class="slide"><img src="https://images.unsplash.com/photo-1510511459019-5dda7724fd87?auto=format&fit=crop&w=1600&q=80" alt="Ilustrasi keamanan siber 1"></div>
+          <div class="slide"><img src="cybersecurity.png" alt="Ilustrasi keamanan siber 2"></div>
+          <div class="slide"><img src="images..jpeg" alt="Ilustrasi keamanan siber 3"></div>
+        </div>
+        <div class="slider-controls">
+          <button class="s-prev" aria-label="Previous">‹</button>
+          <button class="s-next" aria-label="Next">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURE CARDS -->
+  <section id="features" class="features">
+    <h2 class="section-title">Kenapa Pilih Joestar?</h2>
+    <div class="feature-grid">
+      <article class="feature">
+        <h3>Proteksi Jaringan</h3>
+        <p>Firewall next-gen, segmentasi, dan monitoring untuk menjaga ketersediaan dan integritas jaringan Anda.</p>
+      </article>
+
+      <article class="feature">
+        <h3>Pengujian Penetrasi</h3>
+        <p>Tim kami mensimulasikan serangan nyata untuk menemukan celah dan memberi rekomendasi perbaikan terukur.</p>
+      </article>
+
+      <article class="feature">
+        <h3>Enkripsi & Backup</h3>
+        <p>Enkripsi penuh untuk data sensitif, plus rencana backup & recovery yang dapat diandalkan.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <h2 class="section-title">Tentang Joestar</h2>
+    <p class="about-text">Joestar Cyber Security adalah gabungan praktisi security, analis ancaman, dan insinyur sistem yang berfokus pada solusi praktis untuk usaha skala kecil hingga enterprise. Kami mengkombinasikan otomasi, intelijen ancaman, dan kebijakan keamanan untuk meningkatkan resilensi digital Anda.</p>
+  </section>
+
+  <!-- CONTACT (simple form — non-functional tanpa backend) -->
+  <section id="contact" class="contact">
+    <h2 class="section-title">Hubungi Kami</h2>
+    <form class="contact-form" id="contact-form" action="#" method="post" autocomplete="off">
+      <div class="row">
+        <input type="text" name="name" placeholder="Nama" required>
+        <input type="email" name="email" placeholder="Email" required>
+      </div>
+      <textarea name="message" rows="5" placeholder="Pesan / kebutuhan Anda" required></textarea>
+      <div class="row">
+        <button class="btn primary" type="submit">Kirim Pesan</button>
+        <button class="btn ghost" type="button" onclick="location.href='about.html'">Lihat Layanan</button>
+      </div>
+    </form>
+    <p class="note">Catatan: Form ini demo. Untuk produksi hubungkan ke backend atau layanan form seperti Formspree / Netlify Forms.</p>
+  </section>
+
+  <footer class="footer">
+    <div>© <span id="year">2025</span> Joestar Cyber Security</div>
+    <div class="socials">
+      <a aria-label="Website" href="#" title="Website">🌐</a>
+      <a aria-label="LinkedIn" href="#" title="LinkedIn">💼</a>
+      <a aria-label="Keamanan" href="#" title="Keamanan">🔒</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
